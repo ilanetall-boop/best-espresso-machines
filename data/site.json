@@ -1009,6 +1009,16 @@
       "minutes": 12,
       "date": "2026-11-28",
       "featured": true
+    },
+    {
+      "slug": "delonghi-stilosa-vs-classic-espresso-machine",
+      "title": "De'Longhi Stilosa vs. Classic: Two Entry Machines, $20 Apart",
+      "description": "The Stilosa is a $149.95 manual machine built around a stainless steel boiler and a manual steam wand. The Classic costs $20 less and switches to Thermoblock heating with a built-in milk frother and auto-stop extraction. What the lower price actually trades away.",
+      "category": "Comparison",
+      "hero": "hero-delonghi-stilosa-vs-classic-espresso-machine",
+      "minutes": 13,
+      "date": "2026-11-29",
+      "featured": true
     }
   ]
 }
