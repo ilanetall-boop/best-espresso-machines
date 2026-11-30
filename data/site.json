@@ -1029,6 +1029,16 @@
       "minutes": 16,
       "date": "2026-11-30",
       "featured": true
+    },
+    {
+      "slug": "dual-format-espresso-machines-pods-and-portafilter",
+      "title": "Espresso Machines That Take Both Pods and Ground Coffee: Is the Dual Format Worth It?",
+      "description": "Two current listings from the same manufacturer add a Nespresso-compatible pod portafilter to a standard 20-bar machine, priced $169.99 and $249.99. What switching between capsules and fresh grounds on one machine actually costs you.",
+      "category": "Buying guide",
+      "hero": "hero-dual-format-espresso-machines-pods-and-portafilter",
+      "minutes": 13,
+      "date": "2026-12-01",
+      "featured": true
     }
   ]
 }
