@@ -1019,6 +1019,16 @@
       "minutes": 13,
       "date": "2026-11-29",
       "featured": true
+    },
+    {
+      "slug": "espresso-machine-e61-group-head-explained",
+      "title": "The E61 Group Head: What a Café-Style Standard Actually Changes at Home",
+      "description": "Only one machine in this catalogue, the $999.99 Gemilai Whale, uses a true E61 group head with thermosiphon circulation. What that commercial design changes versus the heat-exchanger and double-boiler groups on machines costing half as much.",
+      "category": "Guide",
+      "hero": "hero-espresso-machine-e61-group-head-explained",
+      "minutes": 16,
+      "date": "2026-11-30",
+      "featured": true
     }
   ]
 }
