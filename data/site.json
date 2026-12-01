@@ -1039,6 +1039,16 @@
       "minutes": 13,
       "date": "2026-12-01",
       "featured": true
+    },
+    {
+      "slug": "ninja-luxe-cafe-premier-gunmetal-vs-stainless-steel",
+      "title": "Ninja Luxe Café Premier: Gunmetal vs. Stainless Steel, Same $499.95",
+      "description": "Two Amazon listings for the same 3-in-1 espresso, drip and cold brew machine differ by four cents and a finish. A look at whether Gunmetal and Stainless Steel are really the only things separating them.",
+      "category": "Honest take",
+      "hero": "hero-ninja-luxe-cafe-premier-gunmetal-vs-stainless-steel",
+      "minutes": 15,
+      "date": "2026-12-02",
+      "featured": true
     }
   ]
 }
