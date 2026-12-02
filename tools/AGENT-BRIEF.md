@@ -5,8 +5,9 @@ slides back to network-average quality. Read `index.html` before you write a lin
 
 ## The pipeline for one new article
 
-1. Pick topic + real products (from `tools/PRODUCTS.md` — the verified database extract).
-   NEVER invent products, prices or specifications.
+1. Pick topic + real products (the daily pipeline's task file lists them, from the product database).
+   NEVER invent products, prices or specifications. `tools/PRODUCTS.md` is a launch-time extract:
+   its prices are stale and must never be copied onto a page.
 2. Hero image: `images/hero-<name>.webp` (1600×900), generated separately and eyeballed
    on a contact sheet before deploy. Reference it; don't create it.
 3. Write `<slug>.html` per the template contract below.
@@ -25,7 +26,8 @@ slides back to network-average quality. Read `index.html` before you write a lin
 - JSON-LD: `Article` (author Ilane Tall, datePublished + dateModified 2026-08-12)
   + `FAQPage` with 3–4 real FAQs that also appear in the body.
   Add `HowTo` for how-to guides. For mini-roundups use `ItemList` of `Product` with
-  `brand` + `offers` — **never `aggregateRating`** (see the no-ratings rule below).
+  `brand` — **never `offers`, `price` or `priceRange`** (zero exact prices, below) and **never
+  `aggregateRating`** (see the no-ratings rule below).
 - Hero `<img src="/images/hero-<name>.webp" width="1600" height="900" loading="eager"
   fetchpriority="high" decoding="async">` immediately under the H1 block.
 - Product images: `/images/amazon-<ASIN>.webp`, `width="800" height="800" loading="lazy"`.
@@ -45,10 +47,10 @@ Amazon's API returns **no rating and no review count** for these 32 machines. Th
   same offence as inventing a score.
 - Anchor every claim in: published specs, what's in the box, machine class
   (steam-driven / pump semi-automatic / super-automatic / capsule), footprint, wattage,
-  tank size, price — plus general, non-product-specific coffee facts
+  tank size, relative price position (never a dollar figure) — plus general, non-product-specific coffee facts
   (e.g. espresso brews at ~9 bar; burr grinders beat blade grinders).
 - Where a trade-off is a judgement, say so in your own voice: "The trade-off is …".
-- Say the honest thing once per article: we compare specs and prices, we don't run a
+- Say the honest thing once per article: we compare specs and relative price, we don't run a
   testing lab, and we don't publish ratings we can't verify.
 
 ## Editorial bar
@@ -57,11 +59,33 @@ Amazon's API returns **no rating and no review count** for these 32 machines. Th
   US audience. No fluff, no repetition, no AI-listicle cadence, no emoji, no scores out of 10.
 - FORBIDDEN phrases: "we tested", "I tested", "after testing", "in our testing",
   "hands-on", "our testing lab". Use "we compared", "we researched", "the spec sheet shows".
-- Any cost/savings math must state its assumptions inline.
+- Any running-cost math (electricity, water) must state its assumptions inline and never use a
+  product's price (zero exact prices).
 - Internal links: to `/` and 3–5 sibling articles **in context**, plus a "Keep reading"
   block at the end. Sibling slugs are listed in `data/site.json`.
 - Health/safety-adjacent points (caffeine, descaling chemicals, hot steam) framed as
   general information and manufacturer guidance, never as medical advice.
+
+## Zero exact prices (Amazon Associates compliance — since 2026-12-02)
+
+Amazon put the account on notice (Issue Code 83441-US): a page may not show an Amazon price that
+can be older than 24 hours. This site therefore shows NO Amazon price at all.
+
+- No dollar amount anywhere on the page: prose, headings, captions, tables, FAQ, `<title>`, meta
+  description, OG tags, JSON-LD. Not "$29.99", not "$378", not "about $200", not spelled out
+  ("twelve dollars").
+- No price chip, no "Price" label, no "Price" table column, no JSON-LD `offers`, `price` or
+  `priceRange`. The buy button keeps its "Check price" text.
+- No price gaps or derived costs ("$20 apart", "$60 more", "saves $65", "$15 each", "$1.20 per
+  bottle", "twice the price"), no payback or cost-per-use math built on a product's price, and no
+  "same price" / "identical price" claims: they hinge on figures that change daily.
+- Describe value RELATIVELY: "the least expensive of the five", "the priciest pick here", "close in
+  price to the X", "noticeably more expensive than the Y".
+- Allowed: round budget thresholds that name a category ("under $100", "between $150 and $250",
+  "$1,000 and up") — and only for products that fit it today — and household running costs that
+  are not product prices (electricity per kWh, water per year), with the assumption stated.
+- Enforced, not just asked: `premium-daily.js` checks the finished file against
+  `scripts/lib/sans-prix.js` and refuses to publish an article that still shows an exact price.
 
 ## Verification gate (non-negotiable)
 
