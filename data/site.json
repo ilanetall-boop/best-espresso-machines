@@ -1049,6 +1049,16 @@
       "minutes": 15,
       "date": "2026-12-02",
       "featured": true
+    },
+    {
+      "slug": "espresso-machines-marketed-at-6-bar-vs-20-bar",
+      "title": "The One Machine Here Marketed at 6 Bar, Not 20: Does It Matter at This Budget?",
+      "description": "Nearly every machine in this catalogue advertises 15 to 20 bar. One built-in-grinder model states 6 bar instead. Set against two similarly priced machines with visible pressure gauges, what the lower number actually changes in the cup.",
+      "category": "Honest take",
+      "hero": "hero-espresso-machines-marketed-at-6-bar-vs-20-bar",
+      "minutes": 15,
+      "date": "2026-12-03",
+      "featured": true
     }
   ]
 }
