@@ -1069,6 +1069,16 @@
       "minutes": 15,
       "date": "2026-12-04",
       "featured": true
+    },
+    {
+      "slug": "espresso-machine-pfas-free-and-food-grade-claims-explained",
+      "title": "'PFAS-Free' and 'Food-Grade Materials': What These Claims on an Espresso Machine Actually Cover",
+      "description": "One listing states PFAS-free parts outright; another advertises food-grade materials; most say nothing about what touches your water or milk. A plain-language look at what each claim does and doesn't tell you, using general manufacturing information rather than lab results this site doesn't have.",
+      "category": "Guide",
+      "hero": "hero-espresso-machine-pfas-free-and-food-grade-claims-explained",
+      "minutes": 13,
+      "date": "2026-12-05",
+      "featured": true
     }
   ]
 }
