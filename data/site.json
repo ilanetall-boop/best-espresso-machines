@@ -1099,6 +1099,16 @@
       "minutes": 19,
       "date": "2026-12-07",
       "featured": true
+    },
+    {
+      "slug": "breville-oracle-vs-oracle-touch",
+      "title": "Breville Oracle vs. Oracle Touch: Is a 5.7-Inch Touchscreen Worth the Premium?",
+      "description": "Both grind, dose and tamp automatically from the same dual-boiler foundation. The Touch model adds a 5.7-inch touchscreen and sharper sensors at a noticeably higher price. What that control layer actually buys.",
+      "category": "Comparison",
+      "hero": "hero-breville-oracle-vs-oracle-touch",
+      "minutes": 14,
+      "date": "2026-12-08",
+      "featured": true
     }
   ]
 }
