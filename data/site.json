@@ -1109,6 +1109,16 @@
       "minutes": 14,
       "date": "2026-12-08",
       "featured": true
+    },
+    {
+      "slug": "best-espresso-machines-between-500-and-650",
+      "title": "The Best Espresso Machines Between $500 and $650",
+      "description": "Above the Bambino Plus tier and just below the Barista Touch — the band where a 58mm portafilter, automatic tamping or a touchscreen first show up on the spec sheet.",
+      "category": "Buying guide",
+      "hero": "hero-best-espresso-machines-between-500-and-650",
+      "minutes": 16,
+      "date": "2026-12-09",
+      "featured": true
     }
   ]
 }
