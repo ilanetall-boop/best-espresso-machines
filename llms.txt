@@ -28,6 +28,7 @@ We start from every espresso machine we can source through Amazon's official pro
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [Dual Boilers Without a Temp Switch: What the Claim Actually Means](https://best-espresso-machines.com/espresso-machine-dual-boiler-no-temp-switch-explained): One listing in this catalogue states its dual boiler needs no temperature switching to brew and steam at once. Two other dual-boiler listings make no such claim. What the difference comes down to.
 - [The Best Espresso Machines Between $500 and $650](https://best-espresso-machines.com/best-espresso-machines-between-500-and-650): Above the Bambino Plus tier and just below the Barista Touch — the band where a 58mm portafilter, automatic tamping or a touchscreen first show up on the spec sheet.
 - [Breville Oracle vs. Oracle Touch: Is a 5.7-Inch Touchscreen Worth the Premium?](https://best-espresso-machines.com/breville-oracle-vs-oracle-touch): Both grind, dose and tamp automatically from the same dual-boiler foundation. The Touch model adds a 5.7-inch touchscreen and sharper sensors at a noticeably higher price. What that control layer actually buys.
 - [Best Gemilai Espresso Machines Compared (2026)](https://best-espresso-machines.com/best-gemilai-espresso-machines-compared): From the entry-level Owl to the Whale with a true E61 group head, four current Gemilai models and what separates a semi-automatic from a near-commercial machine under one brand name.
