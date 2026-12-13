@@ -1129,6 +1129,16 @@
       "minutes": 14,
       "date": "2026-12-13",
       "featured": true
+    },
+    {
+      "slug": "buying-a-standalone-grinder-for-a-grinderless-espresso-machine",
+      "title": "Buying a Standalone Grinder for a Machine With No Built-In One",
+      "description": "The Bambino and machines like it skip the grinder entirely. A flat-burr grinder under $60 closes most of the gap — here is what it does and doesn't match from a machine with a built-in grinder.",
+      "category": "Guide",
+      "hero": "hero-buying-a-standalone-grinder-for-a-grinderless-espresso-machine",
+      "minutes": 14,
+      "date": "2026-12-14",
+      "featured": true
     }
   ]
 }
