@@ -1159,6 +1159,16 @@
       "minutes": 15,
       "date": "2026-12-16",
       "featured": true
+    },
+    {
+      "slug": "espresso-machine-pid-control-under-150",
+      "title": "PID Temperature Control Under $150: Which Claims Hold Up",
+      "description": "Five budget machines advertise PID temperature control, a feature usually reserved for pricier prosumer machines. What the chip actually regulates at this tier, and where the marketing gets ahead of the hardware.",
+      "category": "Honest take",
+      "hero": "hero-espresso-machine-pid-control-under-150",
+      "minutes": 17,
+      "date": "2026-12-17",
+      "featured": true
     }
   ]
 }
