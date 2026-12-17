@@ -1169,6 +1169,16 @@
       "minutes": 17,
       "date": "2026-12-17",
       "featured": true
+    },
+    {
+      "slug": "espresso-machine-fast-heating-claims-compared",
+      "title": "Five Seconds to Brew-Ready? What 'Fast Heating' Claims Are Actually Measuring",
+      "description": "One listing promises espresso in five seconds, others say thirty or forty-five. The claims aren't measuring the same thing, and the gap matters more than the number.",
+      "category": "Honest take",
+      "hero": "hero-espresso-machine-fast-heating-claims-compared",
+      "minutes": 15,
+      "date": "2026-12-18",
+      "featured": true
     }
   ]
 }

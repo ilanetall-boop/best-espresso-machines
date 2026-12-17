@@ -28,6 +28,7 @@ We start from every espresso machine we can source through Amazon's official pro
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [Five Seconds to Brew-Ready? What 'Fast Heating' Claims Are Actually Measuring](https://best-espresso-machines.com/espresso-machine-fast-heating-claims-compared): One listing promises espresso in five seconds, others say thirty or forty-five. The claims aren't measuring the same thing, and the gap matters more than the number.
 - [PID Temperature Control Under $150: Which Claims Hold Up](https://best-espresso-machines.com/espresso-machine-pid-control-under-150): Five budget machines advertise PID temperature control, a feature usually reserved for pricier prosumer machines. What the chip actually regulates at this tier, and where the marketing gets ahead of the hardware.
 - [Built-In Grinder Plus a Cold Brew Setting: The Machines That Do Both](https://best-espresso-machines.com/grinder-equipped-espresso-machines-with-cold-brew-mode): Four machines between $144 and $181 pair a built-in grinder with a hot-and-iced or cold brew setting. What stacking both features actually gets you over picking one or the other.
 - [AYCHIRO's Two Near-Identical Listings: What, if Anything, Separates Them](https://best-espresso-machines.com/aychiro-two-nearly-identical-listings-compared): Two current AYCHIRO listings share the same 20-bar pump, the same one-touch operation, and the same price down to the cent. A look at whether there's a real difference hiding in the fine print.
