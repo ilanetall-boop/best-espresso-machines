@@ -28,6 +28,7 @@ We start from every espresso machine we can source through Amazon's official pro
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [Grinding Straight Into the Portafilter: Does It Actually Keep Things Cleaner?](https://best-espresso-machines.com/espresso-machines-that-grind-straight-into-the-portafilter): A handful of built-in grinders dispense ground coffee directly into the portafilter instead of a separate chute or doser. What that design choice changes about mess, retention and your morning routine.
 - [Five Seconds to Brew-Ready? What 'Fast Heating' Claims Are Actually Measuring](https://best-espresso-machines.com/espresso-machine-fast-heating-claims-compared): One listing promises espresso in five seconds, others say thirty or forty-five. The claims aren't measuring the same thing, and the gap matters more than the number.
 - [PID Temperature Control Under $150: Which Claims Hold Up](https://best-espresso-machines.com/espresso-machine-pid-control-under-150): Five budget machines advertise PID temperature control, a feature usually reserved for pricier prosumer machines. What the chip actually regulates at this tier, and where the marketing gets ahead of the hardware.
 - [Built-In Grinder Plus a Cold Brew Setting: The Machines That Do Both](https://best-espresso-machines.com/grinder-equipped-espresso-machines-with-cold-brew-mode): Four machines between $144 and $181 pair a built-in grinder with a hot-and-iced or cold brew setting. What stacking both features actually gets you over picking one or the other.

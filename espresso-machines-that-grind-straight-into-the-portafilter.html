@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grinding Straight Into the Portafilter: Does It Actually Keep Things Cleaner?</title>
+<meta name="description" content="A handful of built-in grinders dispense ground coffee directly into the portafilter instead of a separate chute or doser. What that design choice changes about mess, retention and your morning routine.">
+<link rel="canonical" href="https://best-espresso-machines.com/espresso-machines-that-grind-straight-into-the-portafilter">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Best Espresso Machines">
+<meta property="og:title" content="Grinding Straight Into the Portafilter: Does It Actually Keep Things Cleaner?">
+<meta property="og:description" content="A handful of built-in grinders dispense ground coffee directly into the portafilter instead of a separate chute or doser. What that design choice changes about mess, retention and your morning routine.">
+<meta property="og:url" content="https://best-espresso-machines.com/espresso-machines-that-grind-straight-into-the-portafilter">
+<meta property="og:image" content="https://best-espresso-machines.com/images/hero-espresso-machines-that-grind-straight-into-the-portafilter.webp">
+<meta name="theme-color" content="#1A100C">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="alternate icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  /* premium-editorial-v1 — palette: coffee / amber / copper.
+     NOTE: the --aqua* variable names are inherited from the network template;
+     on this site they carry the copper accent. Do not rename (tools/rebuild-site.js
+     and every article file reference them). */
+  :root{
+    --ground:#F7F3EE; --surface:#FFFFFF; --surface-2:#F0E8DF;
+    --ink:#1F1410; --ink-soft:#43302A; --muted:#7A655A; --line:#E6DACE;
+    --aqua:#B4622A; --aqua-deep:#8F4A18; --aqua-tint:#F8EAE0;
+    --brass:#A9803A; --brass-lite:#DFBB78; --brass-tint:#F6EEDF;
+    --dark:#1A100C; --dark-2:#2C1C14; --on-dark:#F4EAE1; --on-dark-mute:#B69C8B;
+    --star:#D9A400;
+    --shadow:0 1px 2px rgba(31,20,16,.05),0 22px 48px -26px rgba(31,20,16,.30);
+    --shadow-sm:0 1px 2px rgba(31,20,16,.05),0 10px 24px -16px rgba(31,20,16,.24);
+    --radius:20px; --radius-sm:12px; --maxw:1120px;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --ground:#140C09; --surface:#1F1410; --surface-2:#2A1B15;
+    --ink:#F4EAE1; --ink-soft:#DCC9BC; --muted:#AF9788; --line:#3A2720;
+    --aqua:#E08B4E; --aqua-deep:#F0A96E; --aqua-tint:#2A1B12;
+    --brass:#DFBB78; --brass-lite:#EDD4A0; --brass-tint:#2A200F;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }}
+  :root[data-theme="dark"]{
+    --ground:#140C09; --surface:#1F1410; --surface-2:#2A1B15;
+    --ink:#F4EAE1; --ink-soft:#DCC9BC; --muted:#AF9788; --line:#3A2720;
+    --aqua:#E08B4E; --aqua-deep:#F0A96E; --aqua-tint:#2A1B12;
+    --brass:#DFBB78; --brass-lite:#EDD4A0; --brass-tint:#2A200F;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+    font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  a{color:inherit}
+  h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+  .serif{font-family:var(--serif)}
+  p{margin:0 0 1rem}
+  .eyebrow{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+  .tnum{font-variant-numeric:tabular-nums}
+  .stars{color:var(--star);letter-spacing:2px}
+
+  /* ---------- header ---------- */
+  header.site{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 82%,transparent);
+    backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.01em}
+  .brand .bn{font-family:var(--serif);font-size:1.16rem}
+  nav.site a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:600;letter-spacing:.01em;margin-left:22px;transition:color .2s}
+  nav.site a:hover{color:var(--ink)}
+  @media (max-width:660px){nav.site{display:none}}
+
+  /* ---------- hero (immersive dark, roast bloom) ---------- */
+  .hero{position:relative;background:radial-gradient(120% 90% at 80% -10%,var(--dark-2),var(--dark) 60%);color:var(--on-dark);overflow:hidden;isolation:isolate}
+  .caustic{position:absolute;inset:-30%;z-index:0;opacity:.5;pointer-events:none;filter:blur(30px);
+    background:
+      radial-gradient(28% 40% at 22% 30%,rgba(224,139,78,.26),transparent 60%),
+      radial-gradient(24% 34% at 74% 24%,rgba(223,187,120,.22),transparent 60%),
+      radial-gradient(30% 42% at 60% 78%,rgba(180,98,42,.26),transparent 62%);
+    animation:drift 22s ease-in-out infinite alternate}
+  .caustic.b{opacity:.34;animation-duration:30s;animation-direction:alternate-reverse;
+    background:
+      radial-gradient(26% 36% at 40% 60%,rgba(240,169,110,.22),transparent 60%),
+      radial-gradient(22% 30% at 85% 70%,rgba(169,128,58,.20),transparent 60%)}
+  @keyframes drift{0%{transform:translate3d(-2%,-1%,0) scale(1)}50%{transform:translate3d(3%,2%,0) scale(1.08)}100%{transform:translate3d(-1%,3%,0) scale(1.04)}}
+  .hero .wrap{position:relative;z-index:1;padding:74px 26px 88px}
+  .hero .eyebrow{color:var(--brass-lite)}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,1.4rem+4.6vw,4.7rem);letter-spacing:-.02em;max-width:15ch;margin:.5rem 0 0}
+  .hero h1 em{font-style:italic;color:var(--brass-lite)}
+  .hero .lede{font-size:1.24rem;line-height:1.55;color:var(--on-dark-mute);max-width:52ch;margin-top:1.3rem}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:.86rem;color:var(--on-dark-mute)}
+  .hero .meta b{color:var(--on-dark)}
+  .rule{height:1px;background:linear-gradient(90deg,var(--brass),transparent);border:0;margin:26px 0 0;max-width:220px}
+
+  /* ---------- #1 feature (the centerpiece) ---------- */
+  .feature{position:relative;z-index:2;margin:-56px 0 0}
+  .feature .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+    display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+  .feature .left{padding:38px}
+  .feature .kick{display:inline-flex;align-items:center;gap:9px;color:var(--brass-text);font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase}
+  .feature .kick::before{content:"";width:26px;height:1px;background:var(--brass)}
+  .feature h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,1.2rem+2vw,2.7rem);margin:.5rem 0 .2rem}
+  .feature .verdict{color:var(--ink-soft);font-size:1.06rem;margin:.4rem 0 1rem;max-width:44ch}
+  .feature .rl{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;font-size:.92rem;color:var(--muted);margin-bottom:1.2rem}
+  .feature .rl b{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--aqua);color:#fff;font-weight:700;
+    padding:14px 26px;border-radius:12px;text-decoration:none;box-shadow:var(--shadow-sm);transition:transform .15s,background .2s}
+  .btn:hover{background:var(--aqua-deep);transform:translateY(-1px)}
+  .btn .arw{transition:transform .2s}.btn:hover .arw{transform:translateX(3px)}
+  .feature .right{background:linear-gradient(160deg,var(--dark-2),var(--dark));color:var(--on-dark);padding:38px;display:flex;flex-direction:column;justify-content:center;gap:6px;position:relative}
+  .feature .right .lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-mute)}
+  .feature .bigprice{font-family:var(--serif);font-size:clamp(3rem,2rem+4vw,4.4rem);font-weight:600;line-height:1;color:var(--brass-lite)}
+  .feature .bigprice sup{font-size:.4em;top:-1.2em;color:var(--on-dark)}
+  .feature .right .note{color:var(--on-dark-mute);font-size:.92rem;margin-top:6px;max-width:30ch}
+  .feature .right .mono{margin-top:16px;font-family:var(--serif);font-size:1.05rem;color:var(--on-dark)}
+  @media (max-width:820px){.feature .card{grid-template-columns:1fr}.feature .right{order:-1}}
+
+  /* ---------- generic section ---------- */
+  section{padding:44px 0}
+  .kicker{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .kicker .eyebrow{color:var(--aqua-deep)}
+  .kicker::after{content:"";flex:1;height:1px;background:var(--line)}
+  .h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,1.2rem+1.7vw,2.5rem);letter-spacing:-.01em}
+  .sub{color:var(--muted);max-width:62ch;margin:.6rem 0 0}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:24px}
+  .notes .n{background:var(--surface);padding:24px}
+  .notes .num{font-family:var(--serif);font-size:1.5rem;color:var(--brass-text);line-height:1}
+  .notes h3{font-size:1.02rem;font-weight:750;margin:.5rem 0 .35rem}
+  .notes p{font-size:.9rem;color:var(--muted);margin:0}
+  @media (max-width:820px){.notes{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.notes{grid-template-columns:1fr}}
+
+  /* honesty band */
+  .band{background:var(--brass-tint);border:1px solid var(--line);border-left:3px solid var(--brass);
+    border-radius:var(--radius-sm);padding:22px 24px;margin-top:26px}
+  .band h3{font-family:var(--serif);font-weight:600;font-size:1.16rem;margin-bottom:.5rem}
+  .band p{color:var(--ink-soft);font-size:.95rem;margin:0}
+  .band p+p{margin-top:.6rem}
+
+  /* comparison */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface);margin-top:22px}
+  table{border-collapse:collapse;width:100%;min-width:740px;font-size:.94rem}
+  thead th{background:var(--surface-2);text-align:left;padding:16px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line)}
+  td{padding:15px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:var(--surface-2)}
+  td.name{font-family:var(--serif);font-weight:600;font-size:1.05rem}
+  .win td{background:var(--brass-tint)}
+  .win td.name{color:var(--brass-text)}
+  .win td:first-child{box-shadow:inset 3px 0 0 var(--brass)}
+  .price{font-weight:800;font-variant-numeric:tabular-nums}
+  .rev{color:var(--muted);font-size:.82rem}
+  .tget{display:inline-block;background:var(--ink);color:var(--surface);font-weight:700;font-size:.8rem;padding:8px 14px;border-radius:9px;text-decoration:none;white-space:nowrap;transition:background .2s}
+  .tget:hover{background:var(--aqua-deep);color:#fff}
+
+  /* picks (editorial cards) */
+  .picks{display:flex;flex-direction:column;gap:26px;margin-top:26px}
+  .pick{display:grid;grid-template-columns:96px 1fr auto;gap:26px;align-items:start;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:28px}
+  .pick .rank{font-family:var(--serif);font-size:2.6rem;color:var(--brass-text);line-height:.9;font-weight:600}
+  .pick .rank small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:8px}
+  .pick h3{font-family:var(--serif);font-weight:600;font-size:1.44rem}
+  .pick .who{color:var(--aqua-deep);font-weight:700;font-size:.9rem;margin:.25rem 0 .5rem}
+  .pick .rl2{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;font-size:.86rem;color:var(--muted);margin-bottom:.7rem}
+  .pick .rl2 b{color:var(--ink)}
+  .pick p.body{margin:.2rem 0 0;color:var(--ink-soft)}
+  .quote{border-left:2px solid var(--brass);padding-left:14px;margin:.9rem 0 0;font-family:var(--serif);color:var(--ink);font-size:1.02rem}
+  .quote b{font-family:var(--sans);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-text);display:block;margin-bottom:.2rem;font-weight:700}
+  .aside{display:flex;flex-direction:column;align-items:flex-end;gap:12px;text-align:right;min-width:150px}
+  .aside .pr{font-family:var(--serif);font-size:2rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+  .aside .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .buy{display:inline-flex;align-items:center;gap:8px;background:var(--aqua);color:#fff;font-weight:700;padding:11px 20px;border-radius:10px;text-decoration:none;transition:background .2s,transform .15s;font-size:.92rem}
+  .buy:hover{background:var(--aqua-deep);transform:translateY(-1px)}
+  @media (max-width:820px){.pick{grid-template-columns:64px 1fr}.aside{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;text-align:left;border-top:1px solid var(--line);padding-top:16px}}
+
+  /* method / faq */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px}
+  @media (max-width:760px){.cols{grid-template-columns:1fr}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+  .panel .eyebrow{color:var(--aqua-deep)}
+  .panel h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:.5rem 0 .5rem}
+  .panel p{color:var(--muted);margin:0}
+  .faq details{border-top:1px solid var(--line);padding:16px 0}
+  .faq details:first-of-type{border-top:0}
+  .faq summary{cursor:pointer;font-family:var(--serif);font-size:1.12rem;list-style:none;display:flex;justify-content:space-between;gap:14px;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--brass-text);font-family:var(--sans);font-weight:700}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{margin:.8rem 0 0;color:var(--muted)}
+
+  footer.site{margin-top:20px;background:var(--dark);color:var(--on-dark-mute)}
+  footer .wrap{padding:40px 26px}
+  footer .fbrand{font-family:var(--serif);color:var(--on-dark);font-size:1.2rem}
+  footer p{font-size:.84rem;margin:.6rem 0 0;max-width:80ch}
+  footer a{color:var(--brass-lite)}
+  /* imagery */
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+  .hero .himg{border-radius:20px;border:1px solid rgba(223,187,120,.4);box-shadow:0 30px 60px -30px rgba(0,0,0,.55);width:100%;height:auto;display:block}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:30px}}
+  .fpimg{background:#fff;border-radius:14px;padding:14px;box-shadow:0 12px 28px -14px rgba(0,0,0,.5);width:min(230px,70%);margin-bottom:16px}
+  .fpimg img{width:100%;height:auto;display:block}
+  .aside .pimg{width:150px;height:150px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;align-items:center;justify-content:center}
+  .aside .pimg img{max-width:100%;max-height:100%;display:block}
+  @media (max-width:820px){.aside .pimg{width:96px;height:96px;padding:6px}}
+  td.name{display:flex;align-items:center;gap:12px}
+  .thumb{width:46px;height:46px;flex:0 0 auto;background:#fff;border:1px solid var(--line);border-radius:9px;padding:4px}
+  .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+  :focus-visible{outline:2px solid var(--aqua);outline-offset:3px;border-radius:5px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.btn:hover,.buy:hover{transform:none}}
+</style>
+<style id="a11y">:root{--brass-text:#7A5A20;--star:#B07E00}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--brass-text:#EDD4A0;--star:#E8B84B}}:root[data-theme="dark"]{--brass-text:#EDD4A0;--star:#E8B84B}nav.site a{color:var(--ink-soft)}.stars{color:var(--star)}thead th{color:var(--ink-soft)}.rev{color:var(--ink-soft)}.kick{color:var(--brass-text)}.win td.name{color:var(--brass-text)}a.btn,a.buy,.btn,.buy{background:#8F4A18 !important;color:#fff !important;text-decoration:none !important}a.btn:hover,a.buy:hover,.btn:hover,.buy:hover{background:#6E3810 !important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a.btn,:root:not([data-theme="light"]) a.buy,:root:not([data-theme="light"]) .btn,:root:not([data-theme="light"]) .buy{background:#E08B4E !important;color:#24120A !important}:root:not([data-theme="light"]) .btn:hover,:root:not([data-theme="light"]) .buy:hover{background:#F0A96E !important}}:root[data-theme="dark"] a.btn,:root[data-theme="dark"] a.buy,:root[data-theme="dark"] .btn,:root[data-theme="dark"] .buy{background:#E08B4E !important;color:#24120A !important}</style>
+<style id="article">
+  .art{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  .arthead{padding:52px 0 0;max-width:760px}
+  .arthead h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,1.3rem+3.1vw,3.5rem);margin:.5rem 0 0}
+  .arthead .lede{font-size:1.18rem;line-height:1.55;color:var(--ink-soft);margin-top:1.1rem}
+  .byline{font-size:.88rem;color:var(--muted);margin-top:1.1rem}
+  .byline b{color:var(--ink)}
+  .disclose{font-size:.82rem;color:var(--muted);border-left:2px solid var(--brass);padding-left:12px;margin-top:1rem;max-width:70ch}
+  .artimg{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);margin:30px 0 8px}
+  .prose{max-width:68ch;margin:0 auto}
+  .prose h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,1.15rem+1.3vw,2.1rem);margin:2.4rem 0 .8rem}
+  .prose h3{font-family:var(--serif);font-weight:600;font-size:1.24rem;margin:1.7rem 0 .6rem}
+  .prose p{color:var(--ink-soft)}
+  .prose a{color:var(--aqua-deep);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+  .prose strong{color:var(--ink)}
+  .toc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:20px 24px;margin:26px 0 0;box-shadow:var(--shadow-sm)}
+  .toc .eyebrow{color:var(--aqua-deep);display:block;margin-bottom:.6rem}
+  .toc ol{margin:0;padding-left:1.2rem;color:var(--ink-soft);font-size:.94rem}
+  .toc li{margin-bottom:.3rem}
+  .toc a{color:var(--ink-soft);text-decoration:none}
+  .toc a:hover{color:var(--aqua-deep)}
+  .inline-pick{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);padding:20px;margin:1.6rem 0}
+  .inline-pick .ipimg{width:120px;height:120px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;align-items:center;justify-content:center}
+  .inline-pick .ipimg img{max-width:100%;max-height:100%;display:block}
+  .inline-pick h3{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin:0 0 .25rem}
+  .inline-pick p{font-size:.92rem;color:var(--muted);margin:0 0 .7rem}
+  .inline-pick .ipp{font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink)}
+  @media (max-width:620px){.inline-pick{grid-template-columns:1fr}.inline-pick .ipimg{width:96px;height:96px}}
+  .keep{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+  .keep a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:18px 20px;text-decoration:none;box-shadow:var(--shadow-sm);transition:transform .15s,border-color .2s}
+  .keep a:hover{transform:translateY(-2px);border-color:var(--brass)}
+  .keep .kt{font-family:var(--serif);font-size:1.06rem;color:var(--ink);display:block;margin-bottom:.25rem}
+  .keep .kd{font-size:.86rem;color:var(--muted)}
+  @media (max-width:620px){.keep{grid-template-columns:1fr}}
+</style>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "y1k89atvk0");
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W5VH76R0QB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());gtag('config', 'G-W5VH76R0QB');</script>
+</head>
+<body>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Best Espresso Machines">
+    <svg class="logomark" width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+      <defs><radialGradient id="lm" cx="34%" cy="26%" r="86%"><stop offset="0" stop-color="#C2703C"/><stop offset=".68" stop-color="#5A2F16"/><stop offset="1" stop-color="#2A1A10"/></radialGradient></defs>
+      <circle cx="20" cy="20" r="19" fill="url(#lm)"/>
+      <circle cx="20" cy="20" r="18.4" fill="none" stroke="#DFBB78" stroke-width="1.1" stroke-opacity=".92"/>
+      <circle cx="20" cy="20" r="15.3" fill="none" stroke="#F4EAE1" stroke-width=".6" stroke-opacity=".22"/>
+      <path d="M13.2 17.6h11.1v4.9a5.55 5.55 0 0 1-5.55 5.55h0A5.55 5.55 0 0 1 13.2 22.5v-4.9Z" fill="#F9F3EC"/>
+      <path d="M24.6 18.9h1.6a2.5 2.5 0 0 1 0 5h-1.6" fill="none" stroke="#F9F3EC" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M12 29.4h14.6" stroke="#DFBB78" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".9"/>
+      <path d="M17.4 14.4c1.5-1.2-1.1-2.5.4-4.1M21.4 14.4c1.5-1.2-1.1-2.5.4-4.1" fill="none" stroke="#F4EAE1" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".75"/>
+    </svg>
+    <span class="bn">Best&thinsp;Espresso&thinsp;Machines</span>
+  </a>
+  <nav class="site" aria-label="Primary">
+    <a href="/#feature">Top pick</a><a href="/#compare">Compare</a><a href="/#picks">The eight</a><a href="/#how">Method</a><a href="/#faq">FAQ</a>
+  <a href="/guides">All guides</a></nav>
+</div></header>
+
+<div class="art">
+  <div class="arthead">
+    <span class="eyebrow" style="color:var(--aqua-deep)">Guide</span>
+    <h1>Grinding Straight Into the Portafilter: Does It Actually Keep Things Cleaner?</h1>
+    <p class="lede">A handful of built-in grinders dispense ground coffee directly into the portafilter instead of routing it through a separate chute or doser cup. The promise is less mess and less wasted coffee. Here is what that design choice actually changes, and what it doesn't.</p>
+    <p class="byline">By <b>Ilane Tall</b> · Updated December 19, 2026 · Research-based.</p>
+    <p class="disclose">Reader-supported: we may earn a commission if you buy through our links, at no extra cost to you. We compare published specifications and relative pricing; we do not physically test these machines.</p>
+  </div>
+
+  <img class="artimg" src="/images/hero-espresso-machines-that-grind-straight-into-the-portafilter.webp" alt="Built-in espresso machine grinder dispensing fresh grounds directly into a portafilter basket" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async">
+
+  <div class="prose">
+
+    <div class="toc" role="navigation" aria-label="On this page">
+      <span class="eyebrow">On this page</span>
+      <ol>
+        <li><a href="#short">The short answer</a></li>
+        <li><a href="#two-designs">The two designs</a></li>
+        <li><a href="#saves">What direct dispensing actually saves you</a></li>
+        <li><a href="#doesnt">What it doesn't fix</a></li>
+        <li><a href="#retention">The hidden stale-grounds problem</a></li>
+        <li><a href="#picks">The picks</a></li>
+        <li><a href="#locking">Locking the portafilter under the chute without spilling</a></li>
+        <li><a href="#standalone">When a separate grinder still beats either design</a></li>
+        <li><a href="#honest">How we compared these</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </div>
+
+    
+    <!-- PICKS-ENCART:START -->
+<aside class="picks-encart" aria-label="The picks in this guide" style="margin:22px 0 26px;padding:14px 18px 6px;border:1px solid rgba(0,0,0,.12);border-radius:12px;background:rgba(0,0,0,.025);max-width:100%;box-sizing:border-box">
+  <p style="margin:0 0 6px;font-weight:700;font-size:.95rem">The picks in this guide</p>
+  <ul style="list-style:none;margin:0;padding:0">
+    <li style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:10px 0;border-top:1px solid rgba(0,0,0,.09)"><span style="flex:1 1 200px;min-width:0;font-weight:600;line-height:1.35">JustSmart Deluxe Espresso Machine with Double Boiler, Built-in Burr Grinder</span><a class="buy" href="https://www.amazon.com/dp/B0HC3CQMGR?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank" style="padding:8px 14px;font-size:.85rem;white-space:nowrap">Check price on Amazon</a></li>
+    <li style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:10px 0;border-top:1px solid rgba(0,0,0,.09)"><span style="flex:1 1 200px;min-width:0;font-weight:600;line-height:1.35">CASABREWS MARENZA Espresso Machine with Built-in Grinder and Steam Wand</span><a class="buy" href="https://www.amazon.com/dp/B0H364HN1W?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank" style="padding:8px 14px;font-size:.85rem;white-space:nowrap">Check price on Amazon</a></li>
+    <li style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:10px 0;border-top:1px solid rgba(0,0,0,.09)"><span style="flex:1 1 200px;min-width:0;font-weight:600;line-height:1.35">Chefman Crema Supreme 15 Bar Espresso Machine with Coffee Grinder, 30 Grind…</span><a class="buy" href="https://www.amazon.com/dp/B0FNYFXKR7?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank" style="padding:8px 14px;font-size:.85rem;white-space:nowrap">Check price on Amazon</a></li>
+  </ul>
+</aside>
+<!-- PICKS-ENCART:END -->
+<h2 id="short">The short answer</h2>
+    <p>Yes, direct-to-portafilter dispensing keeps the counter cleaner than a grinder that dumps into a doser or a separate hopper cup — there's no intermediate container to overflow, no doser lever to knock grounds off, no funnel to wipe down. But it does not solve the mess that happens after the grind, and it introduces a problem of its own: a chute that sits directly above an open portafilter is also a chute that's harder to brush out, because reaching it usually means removing the portafilter entirely rather than just popping a doser lid.</p>
+    <p>So "cleaner" is real but narrow. It's cleaner at the moment of grinding. It isn't automatically cleaner a week later, and it isn't a substitute for actually cleaning the chute on a schedule.</p>
+
+    <h2 id="two-designs">The two designs</h2>
+    <p>Every built-in grinder has to solve the same problem: beans go in whole at the top, ground coffee needs to land in your portafilter basket at the bottom, and there has to be some mechanism in between for timing and dosing. Manufacturers have settled on two broadly different answers.</p>
+    <p><strong>Grind-direct-to-portafilter</strong> means the grinder's chute sits directly over a forked or swinging bracket that holds the portafilter in place during grinding. You lock the portafilter under the chute, press grind, and the grounds fall straight from the burrs into the basket with nothing collecting them in between. This is the layout on the <strong>JustSmart Deluxe</strong> and the <strong>CASABREWS MARENZA</strong>, both of which build the grinder into the same housing as the brew boiler and route ground coffee down into a portafilter cradle.</p>
+    <p><strong>Grind-into-a-doser</strong> is the older commercial-style answer: the grinder dispenses into a small holding chamber (a doser) with a lever on the side. You grind a batch, it sits in the doser, and you pull the lever to release one dose at a time into a portafilter you hold underneath by hand. Dosers were built for cafés grinding continuously through a shift, not for someone making one or two cups at home, and they've mostly disappeared from home machines for exactly that reason — holding ground coffee in a chamber for hours is the opposite of what you want for freshness.</p>
+    <p>A third, increasingly common variant blurs the line: the grinder dispenses on a timer into a small chute without a true holding chamber, and you position the portafilter under it yourself, similar in spirit to direct-to-portafilter but without a forming bracket locking it in place. The <strong>Chefman Crema Supreme</strong> uses a version of this — a 30-setting grinder that dispenses on activation rather than batch-holding in a doser, closer to the direct camp than the doser camp, though the portafilter isn't cradled by a dedicated locking arm the way it is on the JustSmart.</p>
+
+    <h2 id="saves">What direct dispensing actually saves you</h2>
+    <p>Three things, concretely. First, no transfer step: grounds that go straight from burr chamber to basket never pass through a scoop, a doser chamber or a funnel, so there's one less surface for coffee to stick to and one less thing to clean. Second, no doser lever mechanism to maintain — dosers have springs and a ratcheting lever that themselves collect grounds and occasionally need adjustment. Third, and least discussed: with the portafilter locked directly under the chute, a sneeze, a bump of the counter or an overfilled basket is contained to the basket and the bracket around it, rather than scattering across a doser's internal chamber where you can't see or easily brush it out.</p>
+    <p>None of that is nothing. If you've used a machine with a separate hopper-and-scoop grinder, you know how often a few grounds end up outside the basket on the way there. Direct dispensing removes that specific failure mode.</p>
+
+    <h2 id="doesnt">What it doesn't fix</h2>
+    <p>Direct dispensing does nothing about static. Freshly ground coffee holds an electric charge from the grinding process and clings to the chute walls, the portafilter rim and sometimes the outside of the machine regardless of how short the path to the basket is — that's a property of the grounds, not of the route they travel. Some machines fight this with an anti-static feature or a brief agitation cycle; check the listing rather than assuming direct dispensing alone solves it.</p>
+    <p>It also doesn't fix overfilling. If the grind timer or dose setting puts more coffee in the basket than it holds at the tamped depth your portafilter needs, the excess still has to go somewhere, and "somewhere" is usually the counter around the forked bracket, not inside a contained doser. A doser design can actually be tidier here, since excess grounds stay in the chamber instead of outside the basket — it's one of the rare advantages of the older design.</p>
+    <p>And it doesn't fix anything downstream of the grind: tamping mess, purging the steam wand, or the puck of spent grounds that has to come out of the portafilter after the shot. Direct-to-portafilter grinding is specifically a claim about the grinding step, not about espresso-making mess as a whole.</p>
+
+    <h2 id="retention">The hidden stale-grounds problem</h2>
+    <p>This is the part that gets the least attention from either design, and it's worth stating precisely because it cuts against the "direct is always better" intuition.</p>
+    <p>Every burr grinder retains some ground coffee in the burr chamber and the chute after a grind finishes — a few tenths of a gram clinging to the burrs, more sitting against the walls of whatever path the grounds travel to reach the basket. That retained coffee doesn't disappear. It sits there, exposed to air, until the next grind cycle pushes it out along with the fresh batch.</p>
+    <p>The intuitive assumption is that a shorter, more direct chute retains less than a longer path through a doser mechanism, and geometrically that's often true — less surface area, fewer turns, less to cling to. But it isn't guaranteed by the "direct" label alone. A narrow chute with a sharp bend right above the portafilter bracket can retain just as much as a wider doser path, and because the whole point of direct dispensing is that you can't see into the chute the way you can open a doser lid, retention on a direct-dispensing machine is actually harder to notice and harder to clean out. None of the three machines here publish a retention figure — no manufacturer does — so judge by chute design in product photos and by how accessible the path is for brushing, not by the dispensing style alone.</p>
+    <p>The practical takeaway is the same for every grinder regardless of design: your very first grind of the day, after the machine has sat overnight, is pulling out some amount of yesterday's grounds along with today's beans. Running a short "purge" grind into the bin before your actual dose — a few seconds, into the waste tray rather than the basket — clears old coffee in either design and costs you a pinch of beans to do it.</p>
+
+    <h2 id="picks">The picks</h2>
+    <p>Three machines in this catalogue put the grinder's output path at the center of the design rather than treating it as an afterthought. None of the three publish a rating or review count we can verify, so we're not assigning scores — just laying out what each chute actually does.</p>
+
+    <div class="inline-pick">
+      <div class="ipimg"><img src="/images/amazon-B0HC3CQMGR.webp" alt="JustSmart Deluxe espresso machine with double boiler and built-in burr grinder" width="800" height="800" loading="lazy" decoding="async"></div>
+      <div>
+        <h3>JustSmart Deluxe Espresso Machine with Double Boiler, Built-in Burr Grinder</h3>
+        <p>Semi-automatic, with a built-in burr grinder and a double boiler so brewing and steaming don't compete for heat. The grinder locks the portafilter into a bracket directly under the chute — the cleanest version of the direct design in this group, at the least expensive of the three price positions here.</p>
+        <a class="buy" href="https://www.amazon.com/dp/B0HC3CQMGR?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank">Check price →</a>
+      </div>
+    </div>
+
+    <div class="inline-pick">
+      <div class="ipimg"><img src="/images/amazon-B0H364HN1W.webp" alt="CASABREWS MARENZA espresso machine with built-in grinder and steam wand" width="800" height="800" loading="lazy" decoding="async"></div>
+      <div>
+        <h3>CASABREWS MARENZA Espresso Machine with Built-in Grinder and Steam Wand</h3>
+        <p>A 20-bar pump machine with an LCD display, a built-in grinder feeding the portafilter directly, and a PFAS-free build, sized at roughly 15 by 11.8 by 8.9 inches. Sits in the middle of this list's price position — above the JustSmart, below the Chefman.</p>
+        <a class="buy" href="https://www.amazon.com/dp/B0H364HN1W?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank">Check price →</a>
+      </div>
+    </div>
+
+    <div class="inline-pick">
+      <div class="ipimg"><img src="/images/amazon-B0FNYFXKR7.webp" alt="Chefman Crema Supreme espresso machine with coffee grinder and milk frother" width="800" height="800" loading="lazy" decoding="async"></div>
+      <div>
+        <h3>Chefman Crema Supreme 15 Bar Espresso Machine with Coffee Grinder, 30 Grind Settings</h3>
+        <p>15-bar pump, a milk frother and steam wand, a 3&nbsp;L removable water tank, stainless build, and a grinder with 30 settings — more grind adjustability than either of the other two picks publish. The priciest of the three positions in this list, and the largest footprint of the group (listed size: large).</p>
+        <a class="buy" href="https://www.amazon.com/dp/B0FNYFXKR7?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank">Check price →</a>
+      </div>
+    </div>
+
+    <div class="tablewrap"><table>
+      <thead><tr><th>Machine</th><th>Dispensing path</th><th>Grind settings</th><th>Size</th><th></th></tr></thead>
+      <tbody>
+        <tr class="win"><td class="name"><span class="thumb"><img src="/images/amazon-B0HC3CQMGR.webp" alt="" width="46" height="46" loading="lazy" decoding="async"></span><span>JustSmart Deluxe</span></td><td>Direct to locked portafilter</td><td>Not published</td><td>Semi-automatic</td><td><a class="tget" href="https://www.amazon.com/dp/B0HC3CQMGR?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank">Check price</a></td></tr>
+        <tr><td class="name"><span class="thumb"><img src="/images/amazon-B0H364HN1W.webp" alt="" width="46" height="46" loading="lazy" decoding="async"></span><span>CASABREWS MARENZA</span></td><td>Direct to portafilter</td><td>Not published</td><td>15.04 × 11.81 × 8.9 in</td><td><a class="tget" href="https://www.amazon.com/dp/B0H364HN1W?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank">Check price</a></td></tr>
+        <tr><td class="name"><span class="thumb"><img src="/images/amazon-B0FNYFXKR7.webp" alt="" width="46" height="46" loading="lazy" decoding="async"></span><span>Chefman Crema Supreme</span></td><td>Chute-dispensed, positioned by hand</td><td>30 settings</td><td>Large</td><td><a class="tget" href="https://www.amazon.com/dp/B0FNYFXKR7?tag=best-espressomach-20" rel="nofollow sponsored noopener" target="_blank">Check price</a></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="locking">Locking the portafilter under the chute without spilling grounds</h2>
+    <p>The one skill a direct-dispensing machine actually demands of you, and the one most first-time owners get wrong for the first week: the portafilter has to seat fully into the bracket or fork under the chute before you start the grind, not partway. A portafilter that's resting against the bracket but not locked home sits at a slightly different angle and a slightly different height than the chute expects, and the first few seconds of grounds land on the rim or the counter instead of in the basket.</p>
+    <p>The fix is mechanical, not a matter of care: push the portafilter in until it stops and, on machines with a locking lever or swing-arm, until you feel or hear it click or clamp. Most direct-to-portafilter designs, including the bracket style on the JustSmart, won't start grinding — or will warn you — if the portafilter isn't seated, specifically because of this failure mode. Check your specific model's manual on this; it's a safety-adjacent interlock on some machines and a manual step you're responsible for on others.</p>
+    <p>Basket choice matters too. A double-shot basket holds more volume than a single, and running a double-shot grind timer into a single basket overflows the basket itself before the grounds even have a chance to compact — a problem no dispensing design solves, because it isn't a dispensing problem. Match the grind timer or dose setting to the basket that's actually in the portafilter.</p>
+    <p>Finally, grind with the portafilter handle angled slightly so you can see into the basket, if the machine's bracket allows it — on a fork-style lock you often can't rotate it much, but on machines with more clearance it helps you catch an obviously wrong dose before it becomes a tamped, overflowing mess.</p>
+
+    <h2 id="standalone">When a separate grinder still beats either design</h2>
+    <p>Direct dispensing and doser dispensing are both designs for a grinder that lives inside the espresso machine. A standalone burr grinder sitting beside the machine is a third option, and for some households it beats both.</p>
+    <p>The clearest case is single-dosing — weighing out exactly the grams you need for one shot, grinding them, and leaving nothing behind in a hopper. A standalone grinder with a small catch cup or a portafilter holder of its own does this without being locked into the espresso machine's chute geometry at all, and because you control the whole path by hand, you can see exactly what lands where. If retention and staleness bother you more than counter space does, a standalone grinder is the more direct fix — more direct, even, than a "direct-to-portafilter" built-in, because nothing about a built-in chute lets you inspect what's retained between grinds.</p>
+    <p>The other case is simply reliability of the integration. A built-in grinder and the brew boiler share one chassis and one warranty; if the grinder half fails, the whole machine typically goes in for service rather than a single swappable part. A standalone grinder that fails is its own, contained repair, and the espresso machine keeps working with bagged pre-ground coffee in the meantime — a real downgrade in cup quality, but not a dead machine. Our guide to <a href="/buying-a-standalone-grinder-for-a-grinderless-espresso-machine">buying a standalone grinder for a machine with no built-in one</a> covers what to look for if you go this route.</p>
+    <p>None of that makes direct dispensing a bad design — for someone making one or two drinks a day who wants the simplest possible counter, it's a genuine improvement over a doser. It just isn't the final word on mess or freshness, and it shouldn't be marketed or read as one.</p>
+
+    <h2 id="honest">How we compared these</h2>
+    <p>We compare published specifications, what's described in the listing, machine class and relative price position — we do not physically test these machines, we do not run a testing lab, and we do not publish ratings we cannot verify. Where a manufacturer doesn't publish a figure, such as grind retention or anti-static treatment, we say so rather than estimate one. The general facts here — that ground coffee retains static charge, that burr chambers retain some coffee between grinds, that a double shot needs more basket volume than a single — are standard background rather than claims about any specific product.</p>
+    <p>Pricing is described only in relative terms (which of the three costs more or less than the others) per our <a href="/best-espresso-machines-between-500-and-650">zero-exact-price policy</a>; we don't quote an Amazon dollar figure anywhere on this site. For more on how grinder mechanics shape a shot generally, our piece on <a href="/espresso-machine-with-grinder-vs-separate-grinder">built-in versus separate grinders</a> covers dose control and upgrade economics in more depth.</p>
+
+    <h2 id="faq">Frequently asked questions</h2>
+    <div class="panel faq" style="margin-top:22px">
+      <details open><summary>Is grinding straight into the portafilter actually better than a doser?</summary><p>For home use, generally yes — a doser was designed for café volume, holding a reserve of ground coffee for a lever-pull dose, and that reserve sits around going stale between uses in a way that doesn't suit making one or two drinks a day. Direct dispensing skips the holding chamber entirely. Where a doser can still win is overflow containment: excess grounds from an oversized dose stay inside a doser's chamber rather than spilling outside the basket.</p></details>
+      <details><summary>Why does ground coffee stick to the chute even with a short direct path?</summary><p>Static. Grinding generates an electric charge in the grounds that makes them cling to any nearby surface — the chute wall, the portafilter rim, the grinder housing — regardless of how short or direct the path to the basket is. It's a property of freshly ground coffee, not a flaw specific to one dispensing design. Some machines include an anti-static or brief agitation feature to reduce it; check the specific listing.</p></details>
+      <details><summary>Do built-in grinders retain old grounds between uses?</summary><p>Yes, to some degree, on every burr grinder regardless of dispensing design — a small amount of ground coffee clings to the burr chamber and the chute after each grind and gets pushed out with the next one. None of the three machines in this guide publish a retention figure, which is typical; no manufacturer does. Running a short purge grind into the waste tray before your real dose clears out yesterday's leftovers in either direct or doser designs.</p></details>
+      <details><summary>What happens if the portafilter isn't locked in before grinding?</summary><p>On a direct-to-portafilter design, an unseated portafilter sits at the wrong height or angle under the chute, so the first grounds land on the rim or the counter instead of in the basket. Many machines with a locking bracket or swing-arm won't grind, or will flag an error, until the portafilter is fully seated — but this varies by model, so check your manual rather than assume an interlock exists.</p></details>
+    </div>
+
+    <h2 id="keep">Keep reading</h2>
+    <div class="keep">
+      <a href="/espresso-machine-with-grinder-vs-separate-grinder"><span class="kt">Built-in grinder vs. separate grinder</span><span class="kd">Dose control, retention and upgrade economics compared.</span></a>
+      <a href="/buying-a-standalone-grinder-for-a-grinderless-espresso-machine"><span class="kt">Buying a standalone grinder</span><span class="kd">For machines with no built-in grinder at all.</span></a>
+      <a href="/grinder-equipped-espresso-machines-with-cold-brew-mode"><span class="kt">Built-in grinder plus cold brew</span><span class="kd">Machines that stack both features.</span></a>
+      <a href="/espresso-machine-pid-control-under-150"><span class="kt">PID control under $150</span><span class="kd">Which temperature-control claims hold up.</span></a>
+      <a href="/espresso-machine-fast-heating-claims-compared"><span class="kt">'Fast heating' claims compared</span><span class="kd">What five-second brew-ready promises are really measuring.</span></a>
+      <a href="/guides"><span class="kt">All espresso guides</span><span class="kd">Choosing, dialling in and living with a machine.</span></a>
+    </div>
+
+  </div>
+</div>
+
+<footer class="site"><div class="wrap">
+  <div class="fbrand">Best Espresso Machines</div>
+  <p>Independent, research-based comparisons of home espresso machines, grinders and the gear around them.</p>
+  <p style="margin:.5rem 0 0"><a href="/about">About</a> · <a href="/guides">All guides</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p>
+  <p>Reader-supported: we may earn a commission when you buy through our links, at no additional cost to you. Comparisons are based on published specifications and pricing; we do not physically test products and we do not publish ratings we cannot verify. Prices change frequently — confirm the current price on Amazon. As an Amazon Associate, we earn from qualifying purchases. © 2026 Best Espresso Machines.</p>
+</div></footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+ "headline":"Grinding Straight Into the Portafilter: Does It Actually Keep Things Cleaner?",
+ "description":"A handful of built-in grinders dispense ground coffee directly into the portafilter instead of a separate chute or doser. What that design choice changes about mess, retention and your morning routine.",
+ "image":"https://best-espresso-machines.com/images/hero-espresso-machines-that-grind-straight-into-the-portafilter.webp",
+ "author":{"@type":"Person","name":"Ilane Tall"},
+ "publisher":{"@type":"Organization","name":"Best Espresso Machines"},
+ "datePublished":"2026-12-19","dateModified":"2026-12-19",
+ "mainEntityOfPage":{"@type":"WebPage","@id":"https://best-espresso-machines.com/espresso-machines-that-grind-straight-into-the-portafilter"},
+ "articleSection":"Guide"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is grinding straight into the portafilter actually better than a doser?","acceptedAnswer":{"@type":"Answer","text":"For home use, generally yes. A doser was designed for café volume, holding a reserve of ground coffee for a lever-pull dose, and that reserve sits around going stale between uses in a way that doesn't suit making one or two drinks a day. Direct dispensing skips the holding chamber entirely. Where a doser can still win is overflow containment: excess grounds from an oversized dose stay inside a doser's chamber rather than spilling outside the basket."}},{"@type":"Question","name":"Why does ground coffee stick to the chute even with a short direct path?","acceptedAnswer":{"@type":"Answer","text":"Static. Grinding generates an electric charge in the grounds that makes them cling to any nearby surface, regardless of how short or direct the path to the basket is. It's a property of freshly ground coffee, not a flaw specific to one dispensing design. Some machines include an anti-static or brief agitation feature to reduce it."}},{"@type":"Question","name":"Do built-in grinders retain old grounds between uses?","acceptedAnswer":{"@type":"Answer","text":"Yes, to some degree, on every burr grinder regardless of dispensing design. A small amount of ground coffee clings to the burr chamber and the chute after each grind and gets pushed out with the next one. Running a short purge grind into the waste tray before a real dose clears out yesterday's leftovers in either direct or doser designs."}},{"@type":"Question","name":"What happens if the portafilter isn't locked in before grinding?","acceptedAnswer":{"@type":"Answer","text":"On a direct-to-portafilter design, an unseated portafilter sits at the wrong height or angle under the chute, so the first grounds land on the rim or the counter instead of in the basket. Many machines with a locking bracket or swing-arm won't grind, or will flag an error, until the portafilter is fully seated, but this varies by model."}}]}
+</script>
+
+<script src="/site.js" defer></script>
+</body>
+</html>

@@ -1179,6 +1179,16 @@
       "minutes": 15,
       "date": "2026-12-18",
       "featured": true
+    },
+    {
+      "slug": "espresso-machines-that-grind-straight-into-the-portafilter",
+      "title": "Grinding Straight Into the Portafilter: Does It Actually Keep Things Cleaner?",
+      "description": "A handful of built-in grinders dispense ground coffee directly into the portafilter instead of a separate chute or doser. What that design choice changes about mess, retention and your morning routine.",
+      "category": "Guide",
+      "hero": "hero-espresso-machines-that-grind-straight-into-the-portafilter",
+      "minutes": 13,
+      "date": "2026-12-19",
+      "featured": true
     }
   ]
 }
