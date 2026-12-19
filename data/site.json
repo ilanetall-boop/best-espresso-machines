@@ -1189,6 +1189,16 @@
       "minutes": 13,
       "date": "2026-12-19",
       "featured": true
+    },
+    {
+      "slug": "breville-barista-express-impress-vs-barista-touch-impress",
+      "title": "Breville Barista Express Impress vs. Barista Touch Impress: What the Touchscreen Adds to the Same Puck System",
+      "description": "Both machines share Breville's self-adjusting Impress puck system. The Touch model adds an automatic steam wand, a cold brew function and a touchscreen on top of it. What that layer is actually for.",
+      "category": "Comparison",
+      "hero": "hero-breville-barista-express-impress-vs-barista-touch-impress",
+      "minutes": 13,
+      "date": "2026-12-20",
+      "featured": true
     }
   ]
 }
