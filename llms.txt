@@ -28,6 +28,7 @@ We start from every espresso machine we can source through Amazon's official pro
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [HOMTINEX's Two Listings: Black or Grey, and Does Either Cost You Anything](https://best-espresso-machines.com/homtinex-espresso-machine-black-vs-grey): Two current HOMTINEX listings share the same grinder, steam wand and cold brew setting, down to the wording of the bullet points. The only real difference on the page is the finish.
 - [Breville Barista Express Impress vs. Barista Touch Impress: What the Touchscreen Adds to the Same Puck System](https://best-espresso-machines.com/breville-barista-express-impress-vs-barista-touch-impress): Both machines share Breville's self-adjusting Impress puck system. The Touch model adds an automatic steam wand, a cold brew function and a touchscreen on top of it. What that layer is actually for.
 - [Grinding Straight Into the Portafilter: Does It Actually Keep Things Cleaner?](https://best-espresso-machines.com/espresso-machines-that-grind-straight-into-the-portafilter): A handful of built-in grinders dispense ground coffee directly into the portafilter instead of a separate chute or doser. What that design choice changes about mess, retention and your morning routine.
 - [Five Seconds to Brew-Ready? What 'Fast Heating' Claims Are Actually Measuring](https://best-espresso-machines.com/espresso-machine-fast-heating-claims-compared): One listing promises espresso in five seconds, others say thirty or forty-five. The claims aren't measuring the same thing, and the gap matters more than the number.
