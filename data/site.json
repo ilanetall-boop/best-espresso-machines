@@ -1209,6 +1209,16 @@
       "minutes": 14,
       "date": "2026-12-21",
       "featured": true
+    },
+    {
+      "slug": "gaggia-vs-original-rancilio-silvia",
+      "title": "The Gaggia and the Original Rancilio Silvia: What No-Frills Commercial Design Still Buys You",
+      "description": "No touchscreen, no PID, no cold brew mode. Two single-boiler classics built around a commercial-style group head and portafilter, and the case for buying one over a feature-loaded modern machine.",
+      "category": "Honest take",
+      "hero": "hero-gaggia-vs-original-rancilio-silvia",
+      "minutes": 14,
+      "date": "2026-12-22",
+      "featured": true
     }
   ]
 }
