@@ -1219,6 +1219,16 @@
       "minutes": 14,
       "date": "2026-12-22",
       "featured": true
+    },
+    {
+      "slug": "gaggia-classic-evo-pro-colors-compared",
+      "title": "Gaggia Classic Evo Pro in Four Colors: Does Color Change Anything",
+      "description": "Polar White, Industrial Grey, Jungle Green and Lava Red list the same lever, the same boiler, the same portafilter. A look at whether the paint is really the only difference.",
+      "category": "Honest take",
+      "hero": "hero-gaggia-classic-evo-pro-colors-compared",
+      "minutes": 16,
+      "date": "2026-12-23",
+      "featured": true
     }
   ]
 }
