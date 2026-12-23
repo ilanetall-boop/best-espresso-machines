@@ -1229,6 +1229,16 @@
       "minutes": 16,
       "date": "2026-12-23",
       "featured": true
+    },
+    {
+      "slug": "delonghi-la-specialista-lineup-compared",
+      "title": "De'Longhi La Specialista Lineup: Base, Opera, Prestigio or Maestro",
+      "description": "Four La Specialista machines share a sensor grinder and a steam wand lineage, then diverge on preset recipes and tamping automation. What actually separates them.",
+      "category": "Comparison",
+      "hero": "hero-delonghi-la-specialista-lineup-compared",
+      "minutes": 15,
+      "date": "2026-12-24",
+      "featured": true
     }
   ]
 }
