@@ -1239,6 +1239,16 @@
       "minutes": 15,
       "date": "2026-12-24",
       "featured": true
+    },
+    {
+      "slug": "gaggia-classic-e24-vs-classic-pro",
+      "title": "Gaggia Classic E24 vs Classic Pro: What Separates the Tiers",
+      "description": "Both carry the Classic name and a commercial-style portafilter. Tank capacity and a few build details are where the step up actually shows.",
+      "category": "Comparison",
+      "hero": "hero-gaggia-classic-e24-vs-classic-pro",
+      "minutes": 15,
+      "date": "2026-12-25",
+      "featured": true
     }
   ]
 }
