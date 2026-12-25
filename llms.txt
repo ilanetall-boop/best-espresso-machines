@@ -28,6 +28,7 @@ We start from every espresso machine we can source through Amazon's official pro
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [Oracle Touch vs Barista Touch Impress: How Much Automation](https://best-espresso-machines.com/breville-oracle-touch-vs-barista-touch-impress): The Oracle Touch grinds, doses and tamps on its own. The Touch Impress grinds and self-adjusts the puck but still asks for a human tamp. What that gap actually buys.
 - [Gaggia Classic E24 vs Classic Pro: What Separates the Tiers](https://best-espresso-machines.com/gaggia-classic-e24-vs-classic-pro): Both carry the Classic name and a commercial-style portafilter. Tank capacity and a few build details are where the step up actually shows.
 - [De'Longhi La Specialista Lineup: Base, Opera, Prestigio or Maestro](https://best-espresso-machines.com/delonghi-la-specialista-lineup-compared): Four La Specialista machines share a sensor grinder and a steam wand lineage, then diverge on preset recipes and tamping automation. What actually separates them.
 - [Gaggia Classic Evo Pro in Four Colors: Does Color Change Anything](https://best-espresso-machines.com/gaggia-classic-evo-pro-colors-compared): Polar White, Industrial Grey, Jungle Green and Lava Red list the same lever, the same boiler, the same portafilter. A look at whether the paint is really the only difference.

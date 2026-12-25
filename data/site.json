@@ -1249,6 +1249,16 @@
       "minutes": 15,
       "date": "2026-12-25",
       "featured": true
+    },
+    {
+      "slug": "breville-oracle-touch-vs-barista-touch-impress",
+      "title": "Oracle Touch vs Barista Touch Impress: How Much Automation",
+      "description": "The Oracle Touch grinds, doses and tamps on its own. The Touch Impress grinds and self-adjusts the puck but still asks for a human tamp. What that gap actually buys.",
+      "category": "Comparison",
+      "hero": "hero-breville-oracle-touch-vs-barista-touch-impress",
+      "minutes": 14,
+      "date": "2026-12-26",
+      "featured": true
     }
   ]
 }
