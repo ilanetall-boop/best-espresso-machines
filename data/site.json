@@ -1279,6 +1279,16 @@
       "minutes": 15,
       "date": "2026-12-28",
       "featured": true
+    },
+    {
+      "slug": "best-espresso-machines-for-a-large-family",
+      "title": "The Best Espresso Machines for a Large Family",
+      "description": "Several drinks back to back before anyone leaves the house. The machines with the tank, the hopper, and the boiler layout to actually keep up.",
+      "category": "Buying guide",
+      "hero": "hero-best-espresso-machines-for-a-large-family",
+      "minutes": 14,
+      "date": "2026-12-29",
+      "featured": true
     }
   ]
 }
