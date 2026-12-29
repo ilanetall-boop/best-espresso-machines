@@ -1289,6 +1289,16 @@
       "minutes": 14,
       "date": "2026-12-29",
       "featured": true
+    },
+    {
+      "slug": "best-dual-boiler-espresso-machines",
+      "title": "The Best Dual-Boiler Espresso Machines",
+      "description": "A second boiler means your shot and your steamed milk stop fighting over the same heat. The lineup that genuinely runs two boilers instead of one.",
+      "category": "Roundup",
+      "hero": "hero-best-dual-boiler-espresso-machines",
+      "minutes": 16,
+      "date": "2026-12-30",
+      "featured": true
     }
   ]
 }
