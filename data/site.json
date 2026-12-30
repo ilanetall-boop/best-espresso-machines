@@ -1299,6 +1299,16 @@
       "minutes": 16,
       "date": "2026-12-30",
       "featured": true
+    },
+    {
+      "slug": "best-espresso-machines-that-also-make-coffee",
+      "title": "The Best Espresso Machines That Also Brew Regular Coffee",
+      "description": "One machine, one plug, two very different drinks. The hybrids that genuinely do both espresso and a drip-style pot well.",
+      "category": "Buying guide",
+      "hero": "hero-best-espresso-machines-that-also-make-coffee",
+      "minutes": 14,
+      "date": "2026-12-31",
+      "featured": true
     }
   ]
 }
