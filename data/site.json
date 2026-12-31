@@ -1309,6 +1309,16 @@
       "minutes": 14,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "delonghi-rivelia-vs-magnifica-evo",
+      "title": "De'Longhi Rivelia vs Magnifica Evo: Two Super-Automatics Compared",
+      "description": "Removable dual bean hoppers against a long-established single-hopper line. What De'Longhi's newer super-automatic actually changes about the routine.",
+      "category": "Comparison",
+      "hero": "hero-delonghi-rivelia-vs-magnifica-evo",
+      "minutes": 14,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
