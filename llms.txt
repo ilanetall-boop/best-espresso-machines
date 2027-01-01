@@ -28,6 +28,7 @@ We start from every espresso machine we can source through Amazon's official pro
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [Gaggia Brera vs Classic Evo Pro: Automatic or Manual Control](https://best-espresso-machines.com/gaggia-brera-vs-classic-evo-pro): One Gaggia grinds and pours at the push of a button. The other hands you a portafilter and a steam wand. Same brand, two very different mornings.
 - [De'Longhi Rivelia vs Magnifica Evo: Two Super-Automatics Compared](https://best-espresso-machines.com/delonghi-rivelia-vs-magnifica-evo): Removable dual bean hoppers against a long-established single-hopper line. What De'Longhi's newer super-automatic actually changes about the routine.
 - [The Best Espresso Machines That Also Brew Regular Coffee](https://best-espresso-machines.com/best-espresso-machines-that-also-make-coffee): One machine, one plug, two very different drinks. The hybrids that genuinely do both espresso and a drip-style pot well.
 - [The Best Dual-Boiler Espresso Machines](https://best-espresso-machines.com/best-dual-boiler-espresso-machines): A second boiler means your shot and your steamed milk stop fighting over the same heat. The lineup that genuinely runs two boilers instead of one.

@@ -1319,6 +1319,16 @@
       "minutes": 14,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "gaggia-brera-vs-classic-evo-pro",
+      "title": "Gaggia Brera vs Classic Evo Pro: Automatic or Manual Control",
+      "description": "One Gaggia grinds and pours at the push of a button. The other hands you a portafilter and a steam wand. Same brand, two very different mornings.",
+      "category": "Comparison",
+      "hero": "hero-gaggia-brera-vs-classic-evo-pro",
+      "minutes": 16,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
